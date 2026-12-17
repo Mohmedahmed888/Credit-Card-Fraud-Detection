@@ -12,3 +12,12 @@ The model is trained on historical transaction data and evaluated using standard
 ---
 
 ## 📂 Project Structure
+
+
+---
+
+## How to Run
+Open Supabase_Storage_migration.ipynb in Google Colab (or Jupyter), then run the cells in order to load the transaction dataset, train the model, and review the evaluation metrics.
+
+## Requirements
+Python 3.x, pandas, numpy, scikit-learn, and a labeled transactions dataset (legitimate vs fraudulent).
